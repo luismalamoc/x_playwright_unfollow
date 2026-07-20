@@ -1,0 +1,3 @@
+playwright>=1.61.0
+# greenlet 3.5.3+ trae wheels precompilados para cp313/cp314 (necesario en Python 3.14)
+greenlet>=3.5.3

@@ -1,0 +1,7 @@
+{
+  "trusted_usernames": [
+    "ejemplo_amigo",
+    "ejemplo_cuenta_importante"
+  ],
+  "description": "Cuentas que NUNCA se dejan de seguir. Pon los @usuario SIN el @. Todo lo que no esté en esta lista se deja de seguir."
+}

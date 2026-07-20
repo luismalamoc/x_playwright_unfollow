@@ -1,0 +1,11 @@
+# Sesión persistente del navegador (contiene tus cookies de login: NO subir)
+x_user_data/
+
+# Configuración personal (se versiona el .example)
+trusted_accounts.json
+
+# Python
+__pycache__/
+*.pyc
+.venv/
+venv/
